@@ -34,39 +34,27 @@ export default function LandingPage() {
         {
           name: "Home",          id: "hero"},
         {
-          name: "Features",          id: "features"},
+          name: "About",          id: "about"},
         {
-          name: "Plans",          id: "pricing"},
+          name: "FAQ",          id: "faq"},
         {
           name: "Contact",          id: "contact"},
       ]}
-      brandName="Elite Gym Saudi"
+      brandName="RIWAJ Fabrics"
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroCarouselLogo
-      logoText="ELITE GYM SA"
-      description="Transform your life with world-class facilities and expert coaching at Saudi Arabia's premier gym destination."
+      logoText="RIWAJ"
+      description="Premium textiles and exquisite fabrics for your bespoke clothing needs."
       buttons={[
-        {
-          text: "Join Today",          href: "#pricing"},
-        {
-          text: "Tour Facilities",          href: "#features"},
+        { text: "View Collection", href: "#features" },
+        { text: "Contact Us", href: "#contact" },
       ]}
       slides={[
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/view-gym-room-training-sports_23-2151699508.jpg",          imageAlt: "Gym interior"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-strong-guy-trains-gym_1157-13788.jpg",          imageAlt: "Weights room"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/interior-equipment-modern-gym-close-up-view-suspension-straps-sport-fitness-health_613910-20264.jpg",          imageAlt: "Cardio area"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-professional-plus-size-dancer-training_23-2150598806.jpg",          imageAlt: "Yoga studio"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/stretching-exercise-fitness-class_23-2148387773.jpg",          imageAlt: "Group training"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/wellness-health-lifestyle-workout-graphic-word_53876-21386.jpg",          imageAlt: "Modern gym facilities"},
+        { imageSrc: "http://img.b2bpic.net/free-photo/rolls-colorful-fabric-textile-shop_23-2148151528.jpg", imageAlt: "Fabric collection" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/colorful-fabrics-textile-factory_23-2148151532.jpg", imageAlt: "Textile textures" },
       ]}
     />
   </div>
@@ -75,12 +63,8 @@ export default function LandingPage() {
       <InlineImageSplitTextAbout
       useInvertedBackground={false}
       heading={[
-        {
-          type: "text",          content: "Redefining "},
-        {
-          type: "image",          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E0xvhjSKYeVeBICZyftkOPevHR/uploaded-1779330343693-4y1q5zim.jpg",          alt: "Elite Gym Logo"},
-        {
-          type: "text",          content: " Fitness in Saudi Arabia"},
+        { type: "text", content: "The Essence of " },
+        { type: "text", content: "Fine Fabrics" },
       ]}
     />
   </div>
@@ -91,15 +75,12 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       features={[
-        {
-          title: "Expert Personal Trainers",          description: "Highly qualified coaches dedicated to your success.",          imageSrc: "http://img.b2bpic.net/free-photo/professional-instructors-gym_329181-14166.jpg",          imageAlt: "Personal trainer"},
-        {
-          title: "State-of-the-Art Gear",          description: "Latest equipment from leading industry brands.",          imageSrc: "http://img.b2bpic.net/free-photo/barbell-weights-rack_23-2147789571.jpg",          imageAlt: "Gym equipment"},
-        {
-          title: "Diverse Classes",          description: "Yoga, HIIT, boxing, and more for every skill level.",          imageSrc: "http://img.b2bpic.net/free-photo/group-sporty-people-bird-dog-exercise-with-instructor_1163-4983.jpg",          imageAlt: "Group class"},
+        { title: "Premium Silk", description: "High-quality silk for luxury garments.", imageSrc: "http://img.b2bpic.net/free-photo/silk-fabric-texture_23-2148467262.jpg" },
+        { title: "Cotton & Linen", description: "Breathable, everyday fabrics of premium quality.", imageSrc: "http://img.b2bpic.net/free-photo/linen-fabric-textures_23-2148567262.jpg" },
+        { title: "Custom Prints", description: "Unique patterns for your creative designs.", imageSrc: "http://img.b2bpic.net/free-photo/colorful-patterned-fabric_23-2148967262.jpg" },
       ]}
-      title="Why Choose Elite Gym?"
-      description="We offer more than just a workout—we provide an environment for total body and mind transformation."
+      title="Our Fabric Collections"
+      description="Discover a world of textures, colors, and quality materials."
     />
   </div>
 
@@ -109,21 +90,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       plans={[
-        {
-          id: "basic",          badge: "Monthly",          price: "300 SAR",          subtitle: "Perfect for starters",          features: [
-            "Gym Access",            "Locker Room",            "Basic Assessment"],
-        },
-        {
-          id: "pro",          badge: "Best Value",          price: "750 SAR",          subtitle: "For fitness enthusiasts",          features: [
-            "Unlimited Classes",            "Personal Locker",            "Free Guest Pass"],
-        },
-        {
-          id: "elite",          badge: "Premium",          price: "1200 SAR",          subtitle: "Total wellness",          features: [
-            "1-on-1 Training",            "Unlimited Access",            "Nutritional Coaching"],
-        },
+        { id: "starter", badge: "Essentials", price: "Varied", subtitle: "Daily wear fabrics", features: ["Cotton options", "Mixed blends", "Standard cuts"] },
+        { id: "premium", badge: "Premium", price: "Contact for rates", subtitle: "Exquisite collections", features: ["Imported Silk", "Designer patterns", "Priority service"] },
       ]}
-      title="Membership Plans"
-      description="Transparent pricing to suit your training frequency."
+      title="Quality Pricing"
+      description="Tailored pricing for individual and bulk orders."
     />
   </div>
 
@@ -133,32 +104,15 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       testimonials={[
-        {
-          id: "1",          name: "Ahmed S.",          role: "Professional",          company: "Client",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/slate-with-letters-dumbbells-apple-towel_23-2147628650.jpg"},
-        {
-          id: "2",          name: "Sarah L.",          role: "Entrepreneur",          company: "Client",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/shot-cheerful-dark-skinned-girl-holds-fitness-mat-bottle-fresh-water-drinks-exhausted-exercising-looks-right-dressed-active-wear-poses-indoor-motivation-healthy-lifestyle_273609-28016.jpg"},
-        {
-          id: "3",          name: "Omar F.",          role: "Student",          company: "Client",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-woman-posing_23-2148759034.jpg"},
-        {
-          id: "4",          name: "Fatima A.",          role: "Professional",          company: "Client",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-attractive-smiling-woman-doing-sports-morning-sunrise-sea-beach-holding-yoga-mat-bottle-water-healthy-lifestyle-listening-music-earphones-wearing-pink-windbreaker-jacket_285396-5642.jpg"},
-        {
-          id: "5",          name: "Khalid K.",          role: "Business Owner",          company: "Client",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-smiling-woman-pajamas-having-breakfast-kitchen-morning-healthy-lifestyle-eating-apple-listening-music-headphones_285396-4892.jpg"},
+        { id: "1", name: "Layla R.", role: "Designer", company: "Fashion Boutique", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/fashion-designer-working_23-2148759034.jpg" },
       ]}
       kpiItems={[
-        {
-          value: "1000+",          label: "Active Members"},
-        {
-          value: "15+",          label: "Expert Coaches"},
-        {
-          value: "5*",          label: "Average Rating"},
+        { value: "500+", label: "Fabric Types" },
+        { value: "15+", label: "Years Experience" },
+        { value: "5*", label: "Customer Satisfaction" },
       ]}
-      title="Member Stories"
-      description="Join a growing community of fitness enthusiasts."
+      title="From Our Clients"
+      description="See what local designers and tailors say about RIWAJ fabrics."
     />
   </div>
 
@@ -167,16 +121,12 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       faqs={[
-        {
-          id: "q1",          title: "Are there ladies-only hours?",          content: "Yes, we offer dedicated ladies-only training times."},
-        {
-          id: "q2",          title: "Can I cancel my membership?",          content: "Yes, you can pause or cancel following our terms."},
-        {
-          id: "q3",          title: "Is parking available?",          content: "Free private parking is available for all members."},
+        { id: "q1", title: "Do you offer international shipping?", content: "We primarily ship within the GCC region." },
+        { id: "q2", title: "Can I get fabric samples?", content: "Yes, we provide swatch kits upon request." },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/call-center-manager-providing-guidance-intern-close-up_482257-118001.jpg"
-      title="Frequently Asked"
-      description="Common questions about our membership and facilities."
+      imageSrc="http://img.b2bpic.net/free-photo/textile-shop-assistant-helping-customer_23-2148567262.jpg"
+      title="Common Questions"
+      description="Everything you need to know about shopping with RIWAJ."
       faqsAnimation="slide-up"
     />
   </div>
@@ -185,53 +135,29 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={true}
-      names={[
-        "Saudi Business Hub",        "Riyadh Fitness Corp",        "Dammam Wellness",        "Jeddah Sportive",        "Al Khobar Gyms",        "National Health Initiative",        "Saudi Athletes Union"]}
-      title="Trusted Partners"
-      description="Working with leaders in the Saudi health ecosystem."
+      names={["Fashion Weekly", "Saudi Textiles Assoc", "Design Daily", "Artisan Crafts", "Regional Fashion Hub"]}
+      title="Trusted by Industry Experts"
+      description="Collaborating with top-tier fashion designers across the region."
     />
   </div>
 
   <div id="contact" data-section="contact">
       <ContactCenter
       useInvertedBackground={false}
-      background={{
-        variant: "gradient-bars"}}
-      tag="Join Now"
-      title="Start Your Journey"
-      description="Sign up to receive a free guest pass for your first visit."
+      background={{ variant: "gradient-bars" }}
+      tag="Contact Us"
+      title="Get in Touch"
+      description="Visit our showroom or send us a message for special orders and wholesale inquiries."
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-photo/clinical-reception-with-waiting-room-facility-lobby-registration-counter-used-patients-with-medical-appointments-empty-reception-desk-health-center-checkup-visits_482257-51247.jpg"
-      logoText="Elite Gym Saudi"
+      imageSrc="http://img.b2bpic.net/free-photo/textile-shop-interior_23-2148151528.jpg"
+      logoText="RIWAJ Fabrics"
       columns={[
-        {
-          title: "Club",          items: [
-            {
-              label: "About Us",              href: "#about"},
-            {
-              label: "Careers",              href: "#"},
-          ],
-        },
-        {
-          title: "Help",          items: [
-            {
-              label: "FAQ",              href: "#faq"},
-            {
-              label: "Contact",              href: "#contact"},
-          ],
-        },
-        {
-          title: "Legal",          items: [
-            {
-              label: "Privacy Policy",              href: "#"},
-            {
-              label: "Terms of Service",              href: "#"},
-          ],
-        },
+        { title: "Shop", items: [{ label: "Catalog", href: "#features" }, { label: "Locations", href: "#contact" }] },
+        { title: "Support", items: [{ label: "FAQ", href: "#faq" }, { label: "Contact", href: "#contact" }] },
       ]}
     />
   </div>
